@@ -10,19 +10,20 @@ header:
 
 
 sections:
-  #- type: call-to-action.html
-  #  section_id: nearestevent
-  #  background_style: bg-info text-white
-  #  title: Большое ночное ориентирование Андрея Зайцева 2024
-  #  text: >-
-  #    9 ноября, пос. Хорлово, городской округ Воскресенск Московской области
-  #  actions:
-  #    #- title: Заявка
-  #    #  url: 'https://orgeo.ru/event/bno2024'
-  #    #  class: btn-light
-  #    - title: Результаты
-  #      url: '2024/bno/'
-  #      class: btn-light
+  - type: call-to-action.html
+    section_id: nearestevent
+    background_style: bg-info text-white
+    title: Рогейн «Побег из 26-го»
+    text: >-
+      31 декабря бежим 3 часа (2 часа на велосипеде).
+      МГУ и окрестности, Воробьёвы горы и новая городская карта от чемпиона мира по рогейну!
+    actions:
+      - title: Заявка
+        url: 'https://orgeo.ru/event/fa2026'
+        class: btn-light
+      #- title: Результаты
+      #  url: '2026/fa/'
+      #  class: btn-light
 
   - type: events.html
     section_id: events
