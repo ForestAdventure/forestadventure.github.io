@@ -36,11 +36,14 @@ sections:
         text: >-
           3 часа бегом по ретро-карте в честь 20-летия первого рогейна в Московском регионе
         actions:
-          - title: Инфобюллетень
-            small: true
-            url: 'retrogaine-inf'
-          - title: Заявка
-            url: 'https://orgeo.ru/event/retrogaine'
+          #- title: Инфобюллетень
+          #  small: true
+          #  url: 'retrogaine-inf'
+          #- title: Заявка
+          #  url: 'https://orgeo.ru/event/retrogaine'
+          #  small: true
+          - title: Результаты
+            url: '2026/retro/'
             small: true
       - title: Большое ночное ориентирование Андрея Зайцева
         img: assets/img/2025/bno.jpg
@@ -61,6 +64,20 @@ sections:
           - title: Страница истории
             url: 'https://tkmgtu.ru/library/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B5_%D0%9D%D0%BE%D1%87%D0%BD%D0%BE%D0%B5_%D0%9E%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5'
             small: true
+
+      - title: Рогейн «Побег из 26-го»
+        img: assets/img/2026/31dec.jpg
+        date: 31 декабря 2026 г.
+        place: Москва, Воробьёвы горы, Большой газон
+        text: >-
+          3 часа бегом (2 часа на велосипеде). МГУ и окрестности, Воробьёвы горы и новая городская карта от чемпиона мира по рогейну!
+        actions:
+          - title: Заявка
+            url: 'https://orgeo.ru/event/fa2026'
+            small: true
+          - title: Инфобюллетень
+            small: true
+            url: 'fa2026-info'
 
       
   - type: call-to-action.html
