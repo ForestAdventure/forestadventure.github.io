@@ -78,7 +78,9 @@ table_border: true
 
 <span style="color: red;">
 **При переходе проезжих частей убедитесь в отсутствии приближающегося транспорта!**
+</span>
 
+<span style="color: red;">
 На Большом газоне расположена лыжная трасса.
 Настоятельно просим избегать движения по ней.
 </span>
@@ -129,7 +131,7 @@ table_border: true
 
 **Фрагменты карты**
 
-{% include aligner.html images="assets/img/2026/map-esc-ex1.png,assets/img/2026/map-esc-ex2.png,assets/img/2025/map-esc-ex3.png" column=2 pill="true" %}
+{% include aligner.html images="assets/img/2026/map-esc-ex1.png,assets/img/2026/map-esc-ex2.png,assets/img/2026/map-esc-ex3.png" column=2 pill="true" %}
 
 Программа
 ------------------------------------
@@ -241,7 +243,7 @@ table_border: true
 
 Контрольный пункт оборудован станцией электронной отметки с номером КП,
 бело-оранжевым знаком КП на листе А5
-или **красно-белой сигнальной лентой** вокруг дерева или столба.
+или красно-белой сигнальной лентой вокруг дерева или столба.
 
 Образец КП будет установлен в центре мероприятия.
 
