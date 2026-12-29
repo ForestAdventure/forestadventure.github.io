@@ -7,7 +7,7 @@ regulations: true
 table_border: true
 ---
 
-![logo]({{ "assets/img/2020/logo-fa-200.png" | relative_url }})
+![logo]({{ "assets/img/2026/logo-esc2026.png" | relative_url }})
 
 Информационный бюллетень №2
 ===========================
