@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Побег из 26-го - Инфобюллетень
-permalink: /fa2026-info/
+permalink: /fa2026-info1/
 background_image: ../assets/img/2026/mgu.jpg
 regulations: true
 table_border: true
