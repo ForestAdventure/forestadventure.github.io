@@ -18,12 +18,12 @@ sections:
       31 декабря бежим 3 часа (2 часа на велосипеде).
       МГУ и окрестности, Воробьёвы горы и новая городская карта от чемпиона мира по рогейну!
     actions:
-      - title: Заявка
-        url: 'https://orgeo.ru/event/fa2026'
-        class: btn-light
-      #- title: Результаты
-      #  url: '2026/fa/'
+      #- title: Заявка
+      #  url: 'https://orgeo.ru/event/fa2026'
       #  class: btn-light
+      - title: Результаты
+        url: '2026/esc/'
+        class: btn-light
 
   - type: events.html
     section_id: events
@@ -73,13 +73,15 @@ sections:
         text: >-
           3 часа бегом (2 часа на велосипеде). МГУ и окрестности, Воробьёвы горы и новая городская карта от чемпиона мира по рогейну!
         actions:
-          - title: Заявка
-            url: 'https://orgeo.ru/event/fa2026'
+          #- title: Заявка
+          #  url: 'https://orgeo.ru/event/fa2026'
+          #  small: true
+          #- title: Инфобюллетень
+          #  small: true
+          #  url: 'fa2026-info'
+          - title: Результаты
+            url: '2026/esc/'
             small: true
-          - title: Инфобюллетень
-            small: true
-            url: 'fa2026-info'
-
       
   - type: call-to-action.html
     section_id: historylink
